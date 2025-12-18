@@ -1,0 +1,4 @@
+firstname,lastname,totalprice,depositpaid,checkin,checkout,additionalneeds
+John,Doe,150,true,2025-12-16,2025-12-18,Breakfast
+Alice,Smith,200,false,2025-12-18,2025-12-20,Lunch
+Bob,Johnson,250,true,2025-12-20,2025-12-22,Dinner

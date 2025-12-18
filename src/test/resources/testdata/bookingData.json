@@ -1,0 +1,35 @@
+[
+  {
+    "firstname": "John",
+    "lastname": "Doe",
+    "totalprice": 150,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2025-12-16",
+      "checkout": "2025-12-18"
+    },
+    "additionalneeds": "Breakfast"
+  },
+  {
+    "firstname": "Alice",
+    "lastname": "Smith",
+    "totalprice": 200,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2025-12-18",
+      "checkout": "2025-12-20"
+    },
+    "additionalneeds": "Lunch"
+  },
+  {
+    "firstname": "Bob",
+    "lastname": "Johnson",
+    "totalprice": 250,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2025-12-20",
+      "checkout": "2025-12-22"
+    },
+    "additionalneeds": "Dinner"
+  }
+]

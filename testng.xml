@@ -1,0 +1,65 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="API Automation Suite"
+       verbose="1"
+       parallel="false"
+       preserve-order="true">
+
+    <!-- ============================= -->
+    <!-- Allure Listener -->
+    <!-- ============================= -->
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+
+    <!-- ============================= -->
+    <!-- SMOKE TESTS -->
+    <!-- ============================= -->
+    <test name="Smoke Tests">
+        <classes>
+            <class name="com.api.automation.tests.RequestSpecTest"/>
+        </classes>
+    </test>
+
+    <!-- ============================= -->
+    <!-- E2E CRUD TESTS -->
+    <!-- ============================= -->
+    <test name="Booking CRUD E2E Tests">
+        <classes>
+            <class name="com.api.automation.tests.booking.BookingCrudE2ETest"/>
+        </classes>
+    </test>
+
+    <!-- ============================= -->
+    <!-- DATA DRIVEN TESTS -->
+    <!-- ============================= -->
+    <test name="Booking Data Driven Tests">
+
+        <classes>
+
+            <!-- JSON -->
+            <class name="com.api.automation.tests.datadriven.BookingDataDrivenTest">
+                <methods>
+                    <include name="testBookingWithJSON"/>
+                </methods>
+            </class>
+
+            <!-- CSV -->
+            <class name="com.api.automation.tests.datadriven.BookingDataDrivenTest">
+                <methods>
+                    <include name="testBookingWithCSV"/>
+                </methods>
+            </class>
+
+            <!-- Excel -->
+            <class name="com.api.automation.tests.datadriven.BookingDataDrivenTest">
+                <methods>
+                    <include name="testBookingWithExcel"/>
+                </methods>
+            </class>
+
+        </classes>
+
+    </test>
+
+</suite>
